@@ -1,0 +1,14 @@
+// Source - https://stackoverflow.com/a/70448974
+// Posted by Ilya Tegmark, modified by community. See post 'Timeline' for change history
+// Retrieved 2026-02-19, License - CC BY-SA 4.0
+{
+    // "editor.formatOnSave": true,
+    // "editor.formatOnType": true,
+    // "rust-analyzer.rustfmt.enableRangeFormatting": true,
+    "[rust]": {
+        "editor.defaultFormatter": "rust-lang.rust-analyzer", 
+        "editor.formatOnSave": true,
+        "editor.tabSize": 4,
+        // "editor.hideCursorInOverviewRuler": true
+    },
+}
